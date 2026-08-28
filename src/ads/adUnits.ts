@@ -6,4 +6,4 @@ import { TestIds } from 'react-native-google-mobile-ads';
 // the real one below.
 export const BANNER_AD_UNIT_ID = __DEV__
   ? TestIds.ADAPTIVE_BANNER
-  : 'ca-app-pub-9318693466829633/6404372189';
+  : 'ca-app-pub-4687548663016677/6260423029';

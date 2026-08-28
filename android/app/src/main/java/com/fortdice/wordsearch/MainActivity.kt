@@ -1,4 +1,4 @@
-package com.wordsearch
+package com.fortdice.wordsearch
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

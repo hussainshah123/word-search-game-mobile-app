@@ -1,9 +1,9 @@
 {
   "name": "wordsearch",
-  "displayName": "wordsearch",
+  "displayName": "Word Search Puzzle",
   "react-native-google-mobile-ads": {
-    "android_app_id": "ca-app-pub-9318693466829633~3861969321",
-    "ios_app_id": "ca-app-pub-9318693466829633~3861969321",
+    "android_app_id": "ca-app-pub-4687548663016677~9970391723",
+    "ios_app_id": "ca-app-pub-4687548663016677~9970391723",
     "sk_ad_network_items": [
       "cstr6suwn9.skadnetwork",
       "4fzdc2evr5.skadnetwork",

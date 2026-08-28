@@ -13,7 +13,7 @@
       android:supportsRtl="true">
       <meta-data
         android:name="com.google.android.gms.ads.APPLICATION_ID"
-        android:value="ca-app-pub-9318693466829633~3861969321" />
+        android:value="ca-app-pub-4687548663016677~9970391723" />
       <activity
         android:name=".MainActivity"
         android:label="@string/app_name"

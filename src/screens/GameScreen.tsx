@@ -43,6 +43,7 @@ import {
 import { hashString } from '../logic/rng';
 import { FoundSelection } from '../logic/types';
 import { SoundManager } from '../audio/SoundManager';
+import AdBanner from '../ads/AdBanner';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Game'>;
 type Status = 'playing' | 'paused' | 'complete' | 'timeup';
@@ -313,7 +314,7 @@ export default function GameScreen({ navigation, route }: Props) {
         })}
       </Animated.View>
 
-      <View style={[styles.footer, { paddingBottom: insets.bottom + spacing.l }]}>
+      <View style={styles.footer}>
         <View style={styles.foundCount}>
           <Text allowFontScaling={false} style={styles.foundCountText}>
             {found.length}/{puzzle.words.length}
@@ -330,6 +331,9 @@ export default function GameScreen({ navigation, route }: Props) {
         />
         <CoinPill coins={game.coins} />
       </View>
+
+      <AdBanner />
+      <View style={{ height: insets.bottom }} />
 
       {status === 'paused' && (
         <PauseOverlay
@@ -438,6 +442,9 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingHorizontal: spacing.l,
+    // Keeps the HINT button well clear of the banner below it so taps on
+    // gameplay controls don't land on the ad (AdMob accidental-click policy).
+    paddingBottom: spacing.l,
   },
   foundCount: {
     backgroundColor: colors.card,

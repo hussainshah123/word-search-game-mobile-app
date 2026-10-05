@@ -10,7 +10,7 @@ import { BANNER_AD_UNIT_ID } from './adUnits';
 import { colors } from '../theme/theme';
 
 /**
- * Anchored adaptive banner for non-gameplay screens. Reserves no space
+ * Anchored adaptive banner shown at the bottom of screens. Reserves no space
  * until an ad actually loads, so a slow/failed fetch never leaves a blank
  * gap in the layout; once loaded it fades in.
  */
